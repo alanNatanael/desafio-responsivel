@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-titulo: 'Luckiest Guy', cursive;
+    --font-corpo: 'Open Sans', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+
+header {
+    width: 100%;
+    min-height: 505px;
+    background-image: url(../img/header.png);
+    background-size: cover;
+    background-position: 69% top;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    font-family: var(--font-titulo);
+    width: 100%;
+    max-width: 250px;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1;
+}
+
+header p {
+    width: 100%;
+    max-width: 381px;
+    font-family: var(--font-corpo);
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 140%;
+
+}
+
+header div.btn {
+    width: 100%;
+    max-width: 381px;
+}
+
+button {
+    font-family: var(--font-corpo);
+    font-weight: 400;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 28px;
+    width: 100%;
+    height: 52px;
+    border: none;
+    cursor: pointer;
+}
+
+header #btn-2 {
+    color: #ffffff;
+    background-color: #23272A;
+    margin-top: 16px;
+}
+
+header .header-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+}
+
+section {
+    width: 100%;
+    /* height: 573px; */
+    padding: 40px 27px;
+}
+
+.section-img img,
+img {
+    max-width: 100%;
+
+}
+
+section h2 {
+    background-color: #ffffff;
+    font-family: var(--font-corpo);
+    font-weight: 800;
+    font-size: 24px;
+    width: 100%;
+    max-width: 370px;
+    line-height: 1.3;
+    color: #23272A;
+    padding-bottom: 27px;
+}
+
+section p {
+    font-family: var(--font-corpo);
+    font-weight: 400;
+    font-size: 1rem;
+    color: #23272A;
+}
+
+
+.section-2,
+.section-2 h2 {
+    background-color: #f6f6f6;
+}
+
+.section-4,
+.section-4 h2 {
+    background-color: #f6f6f6;
+}
+
+.section-4 h2 {
+    font-family: var(--font-titulo);
+    font-weight: 400;
+    font-size: 2rem;
+
+}
+
+footer {
+    background-color: #23272A;
+    text-align: center;
+    padding: 44px 0;
+}
+
+@media screen and (min-width: 971px) {
+
+    header .header-content {
+        display: flex;
+        align-items: center;
+    }
+
+    header
+    .header-content h1 {
+        width: 100%;
+        max-width: 313px;
+        font-size: 56px;
+        text-align: center;
+    }
+
+    header
+    .header-content p {
+        width: 100%;
+        max-width: 757px;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    header div.btn {
+        width: 100%;
+        max-width: 600px;
+        display: flex;
+        flex-direction: row;
+        gap: 24px;
+    }
+
+    header #btn-2 {
+        margin-top: 0;
+    }
+
+    button {
+        width: auto;
+        flex: 1;
+    }
+
+    section {
+        width: 100%;
+        max-width: none;
+        padding: 80px 40px;
+    }
+
+    .container-interno {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 60px;
+    }
+
+    .section-img,
+    .section-content {
+        flex: 1;
+    }
+
+    section h2 {
+        font-size: 48px;
+        max-width: 380px;
+    }
+
+    section p {
+        max-width: 348px
+    }
+
+    .section-2 .container-interno {
+        flex-direction: row-reverse;
+    }
+
+    .section-4 .container-interno {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section-4 
+    .section-content {
+        flex: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .section-4 h2 {
+        text-align: center;
+        width: 100%;
+        max-width: 100%;
+        font-size: 40px;
+    }
+
+    .section-4 p {
+        max-width: 802px;
+        margin: 0 auto;
+    }
+
+    .section-4 img {
+        max-width: 1180px;
+        width: 100%;
+    }
+
+}
